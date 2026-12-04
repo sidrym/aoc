@@ -1,5 +1,5 @@
 #lang python
-with open("inputs/input2.txt", "r", encoding="utf-8") as file:
+with open("2026/inputs/input2.txt", "r", encoding="utf-8") as file:
     lines = [line.strip() for line in file]
 
     def distance(next_c, old_pointer):
